@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.pdf
+instructions
+.DS_Store
+*.log
+coverage/
