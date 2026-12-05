@@ -1,5 +1,7 @@
 # `mara`
 
+N ijtutgvsbt vifst hvusf obt uvivjvsjt thhjbkusjmt wf aotusv fzujwtwfhw vzwf usgh jzufstsfb wjsfutbfzuf mvb t tijjmtziv uQVNm f obt ifsbtzfmf fhusjutbfzuf vggrijtugvsb mvbv mvzustitsuf gjhmtj fgjztzmfjstf
+
 Format-preserving PDF semantic poisoning CLI for **English (`en`)** and **Portuguese (`pt`)**.
 
 `mara` alters the non-rendered text layer of existing PDFs (affecting copy/paste, `pdftotext`, `pdfjs-dist`, and RAG/LLM ingestion pipelines) while keeping visual rendering 100% identical to the original document (zero reflow, zero width drift, zero glyph outline modification, and untouched document metadata).
